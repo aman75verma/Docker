@@ -1,0 +1,2 @@
+Docker Desktop - GUI Interface
+Docker Daemon - Spin up , scale down images.
