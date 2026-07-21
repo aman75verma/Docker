@@ -1,0 +1,47 @@
+We want to make an image of this app.
+So we want to put package.json , main.js , nodeJs runtime.
+
+First of all we have to choose a basic image. 
+Lets say we choose ubuntu image.
+
+Then we'll install node in that ubuntu using curl
+
+Copy local files to that image
+
+Install node
+
+run entrypoints
+
+
+on terminal buiild image using command 
+docker build -t <name> <path>
+
+docker build -t aman-nodejs .
+OR to hub
+docker build -t amanverma75/aman-nodejs .
+
+now go to cmd prompt.
+
+1.Run Image(Spin up container) but dont forget port mapping 
+docker run -it -p 8000:8000 aman-nodejs   using PORT inside that code
+OR 
+docker run -it -e PORT=4000 -p 4000:4000 aman-nodejs   passing port as env and then using it 
+
+2.Run that spinned container in exec manner
+docker exec -it <container-id> bash
+
+
+
+
+
+
+
+
+we could also choose node image.
+image configuration should be optmised
+
+
+Caching and layer Caching
+
+agar copy main.js main.js wali line upar likhte aur code change krte to sari lines rebuild hoti.. 
+so ise last me rakha 
