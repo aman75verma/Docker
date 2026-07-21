@@ -1,0 +1,9 @@
+for eg. for an app you want to use one container for redis , one container for node, one for mongo.
+Now we want to use multiple containers in our application.
+so instead of spinning up all one by one we can write a file which spins and manages the container on pre-built images
+
+
+docker compose up
+docker compose down
+
+docker compose up -d   #detached mode
