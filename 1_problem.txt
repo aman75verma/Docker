@@ -1,0 +1,10 @@
+have to replicate my environment to every team member 
+  eg -nodejs 8
+     - redis 7
+     -windows 11
+its tough to communicate and replicate this on each machine 
+and when we deploy this on cloud then also we have to config there
+when we have to scale our servers then also.
+
+
+solution : containers in docker contains config and setup we can replicate that easily

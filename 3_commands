@@ -1,0 +1,16 @@
+docker -v
+docker run -it ubuntu                          #run image and spin new cont.
+
+docker container ls                            #running container
+docker container ls -a                         #list all containers
+
+docker start wizardly_dewdney                  #particular container
+
+docker exec wizardly_dewdne bash        #one time execution and log list
+docker exec -it wizardly_dewdne bash    #interactive docker terminal
+
+docker image ls
+docker image --help
+
+port mapping
+docker run -it -p 1025:1025 mailhog

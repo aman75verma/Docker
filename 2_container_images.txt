@@ -1,0 +1,19 @@
+docker run -it ubuntu
+  -pulled ubuntu from hub.docker.com if not downloaded
+
+docker image -- contains blueprint for a particular system (eg. environment) ---- class in oops
+container -- instance (executed image) eg executed environment (running) ---- instance of that class
+
+contianers are independent . one image can be run on the multiple container
+
+
+containers just carry the environment information ... we can run a single image on different containers and they are independant
+
+
+eg docker run -it ubuntu.... run it on two terminals it will create two containers running ubuntu (image on them)
+
+
+
+for eg. for an app you want to use one container for redis , one container for node, one for mongo.
+Now we want to use multiple containers in our application.
+so instead of spinning up all one by one we can write a file which spins and manages the container on pre-built images
